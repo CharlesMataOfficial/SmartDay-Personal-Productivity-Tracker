@@ -321,3 +321,17 @@ header p {
 .routineList li span.routine-text {
   flex: 1;
 }
+
+/* Strike-through for completed task/routine items */
+.completed-task span {
+  text-decoration: line-through;
+  color: gray;       /* optional: fade color for completed */
+  opacity: 0.7;
+}
+
+/* Optional: routine time also gets strike-through */
+.completed-task .routine-time {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.7;
+}

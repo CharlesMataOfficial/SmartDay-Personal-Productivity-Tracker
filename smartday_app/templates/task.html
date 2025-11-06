@@ -22,60 +22,12 @@
 
         <!-- dropdown + add button -->
         <div class="menu">
-            <select id="menuDropdown">
-                <option value="task1">Task 1</option>
-                <option value="routine1">Routine 1</option>
-            </select>
+            <select id="menuDropdown"></select>
             <button id="addMenuBtn">Add Menu</button>
         </div>
 
         <!-- container that switches between task/routine -->
-        <div id="contentArea">
-            
-           <!-- task 1 default -->
-<div id="task1Container" class="taskContainer">
-    <h2>Task 1</h2>
-    
-    <!-- input for new task -->
-    <div class="task-input">
-        <input type="text" class="taskInput" placeholder="What's need to be done?" />
-        <button class="addTaskBtn">+</button>
-    </div>
-    
-    <!-- filter buttons -->
-    <div class="filter-container">
-        <button class="filter-btn active" data-filter="all">All (<span class="count-all">0</span>)</button>
-        <button class="filter-btn" data-filter="active">Active (<span class="count-active">0</span>)</button>
-        <button class="filter-btn" data-filter="completed">Completed (<span class="count-completed">0</span>)</button>
-    </div>
-    
-    <!-- list of tasks -->
-    <ul class="taskList"></ul>
-</div>
-
-           <!-- routine 1 default -->
-<div id="routine1Container" class="routineContainer" style="display: none;">
-    <h2>Routine 1</h2>
-    
-    <!-- input for new routine -->
-    <div class="task-input">
-        <input type="time" class="routineTime" value="07:00" />
-        <input type="text" class="routineInput" placeholder="What's your routine?" />
-        <button class="addRoutineBtn">+</button>
-    </div>
-    
-    <!-- filter buttons -->
-    <div class="filter-container">
-        <button class="filter-btn active" data-filter="all">All (<span class="count-all">0</span>)</button>
-        <button class="filter-btn" data-filter="active">Active (<span class="count-active">0</span>)</button>
-        <button class="filter-btn" data-filter="completed">Completed (<span class="count-completed">0</span>)</button>
-    </div>
-    
-    <!-- list of routines -->
-    <ul class="routineList"></ul>
-</div>
-            
-        </div>
+        <div id="contentArea"></div>
 
     </main>
 
